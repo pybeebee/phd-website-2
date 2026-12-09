@@ -47,7 +47,7 @@ external_link: 'https://arxiv.org/abs/2509.26184'
 links:
 #- name: HF Repo
 #  url: https://huggingface.co/collections/yale-nlp/mdcure-6724914875e87f41e5445395
-url_pdf: 'https://arxiv.org/pdf/2509.26184'
+url_pdf: 'https://dl.acm.org/doi/pdf/10.1145/3805712.3808384'
 url_code: 'https://github.com/hltcoe/auto-argue'
 url_dataset: ''
 url_poster: ''

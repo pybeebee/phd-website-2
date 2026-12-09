@@ -36,7 +36,7 @@ external_link: ''
 links:
 #- name: HF Repo
 #  url: https://huggingface.co/collections/yale-nlp/mdcure-6724914875e87f41e5445395
-url_pdf: 'https://arxiv.org/pdf/2605.28778'
+url_pdf: 'https://aclanthology.org/2026.emnlp-main.2529.pdf'
 url_code: 'https://github.com/yale-nlp/marker_internal_confidence'
 url_dataset: ''
 url_poster: 'https://drive.google.com/file/d/1V9KbvOd1RE95FuTIf9FFFdym6eum9Bt1/view?usp=sharing'

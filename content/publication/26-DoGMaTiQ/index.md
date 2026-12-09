@@ -43,7 +43,7 @@ external_link: ''
 links:
 #- name: HF Repo
 #  url: https://huggingface.co/collections/yale-nlp/mdcure-6724914875e87f41e5445395
-url_pdf: 'https://arxiv.org/pdf/2605.04458'
+url_pdf: 'https://dl.acm.org/doi/pdf/10.1145/3805713.3820425'
 url_code: 'https://github.com/manestay/dogmatiq'
 url_dataset: ''
 url_poster: ''
